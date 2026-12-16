@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?><?import javafx.scene.control.*?>
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cl.gymcontrol.controller.MembresiaController" spacing="12" style="-fx-padding: 20;">
+ <Label text="Gestión de membresías" style="-fx-font-size: 22px;-fx-font-weight:bold;"/>
+ <HBox spacing="8"><ComboBox fx:id="cmbCliente" promptText="Cliente" prefWidth="220"/><ComboBox fx:id="cmbTipo" promptText="Tipo"/><DatePicker fx:id="dpInicio" promptText="Inicio"/><DatePicker fx:id="dpFin" promptText="Fin"/><TextField fx:id="txtPrecio" promptText="Precio base" prefWidth="110"/></HBox>
+ <HBox spacing="8"><Button text="Crear membresía" onAction="#guardar"/><Button text="Eliminar seleccionada" onAction="#eliminar"/></HBox>
+ <TableView fx:id="tabla" VBox.vgrow="ALWAYS"><columns><TableColumn fx:id="colCodigo" text="Código" prefWidth="120"/><TableColumn fx:id="colCliente" text="ID Cliente" prefWidth="100"/><TableColumn fx:id="colTipo" text="Tipo" prefWidth="150"/><TableColumn fx:id="colEstado" text="Estado" prefWidth="130"/><TableColumn fx:id="colPrecio" text="Precio final" prefWidth="120"/></columns></TableView>
+</VBox>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?><?import javafx.scene.control.*?>
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cl.gymcontrol.controller.ClienteController" spacing="12" style="-fx-padding: 20;">
+ <Label text="Gestión de clientes" style="-fx-font-size: 22px;-fx-font-weight:bold;"/>
+ <HBox spacing="8"><TextField fx:id="txtNombre" promptText="Nombre"/><TextField fx:id="txtCorreo" promptText="Correo"/><TextField fx:id="txtTelefono" promptText="Teléfono"/></HBox>
+ <HBox spacing="8"><Button text="Guardar / actualizar" onAction="#guardar"/><Button text="Eliminar" onAction="#eliminar"/><Button text="Limpiar" onAction="#limpiar"/></HBox>
+ <TableView fx:id="tabla" VBox.vgrow="ALWAYS"><columns><TableColumn fx:id="colId" text="ID" prefWidth="60"/><TableColumn fx:id="colNombre" text="Nombre" prefWidth="220"/><TableColumn fx:id="colCorreo" text="Correo" prefWidth="260"/><TableColumn fx:id="colTelefono" text="Teléfono" prefWidth="160"/></columns></TableView>
+</VBox>

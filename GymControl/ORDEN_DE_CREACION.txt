@@ -1,0 +1,51 @@
+GYMCONTROL - ORDEN DE ARCHIVOS
+
+Los códigos están separados: cada clase/interfaz/controlador tiene su propio archivo .java.
+
+
+1. CONFIGURACIÓN
+   pom.xml
+   database/01_crear_usuario.sql
+   database/02_tablas.sql
+
+2. CONEXIÓN A BASE DE DATOS
+   src/main/java/cl/gymcontrol/database/ConexionBD.java
+
+3. MODELO (POO)
+   src/main/java/cl/gymcontrol/model/Estado.java
+   src/main/java/cl/gymcontrol/model/IRenovable.java
+   src/main/java/cl/gymcontrol/model/Cliente.java
+   src/main/java/cl/gymcontrol/model/Membresia.java
+   src/main/java/cl/gymcontrol/model/MembresiaBasica.java
+   src/main/java/cl/gymcontrol/model/MembresiaPremium.java
+   src/main/java/cl/gymcontrol/model/MembresiaPersonalizada.java
+
+4. DAO (ACCESO A DATOS)
+   src/main/java/cl/gymcontrol/dao/ClienteDAO.java
+   src/main/java/cl/gymcontrol/dao/ClienteDAOImpl.java
+   src/main/java/cl/gymcontrol/dao/MembresiaDAO.java
+   src/main/java/cl/gymcontrol/dao/MembresiaDAOImpl.java
+
+5. REPOSITORY
+   src/main/java/cl/gymcontrol/repository/GimnasioRepository.java
+
+6. CONTROLADORES MVC
+   src/main/java/cl/gymcontrol/controller/GymControlController.java
+   src/main/java/cl/gymcontrol/controller/ClienteController.java
+   src/main/java/cl/gymcontrol/controller/MembresiaController.java
+
+7. VISTAS JAVAFX (FXML)
+   src/main/resources/view/GymControl.fxml
+   src/main/resources/view/Clientes.fxml
+   src/main/resources/view/Membresias.fxml
+
+8. INICIO DE LA APLICACIÓN
+   src/main/java/cl/gymcontrol/GymControlApp.java
+
+IMPORTANTE
+- No pegues todos los códigos dentro de una sola clase.
+- Cada archivo .java debe contener únicamente el código de esa clase o interfaz.
+- El nombre del archivo debe coincidir con el nombre de la clase pública.
+- Mantén los paquetes y carpetas tal como aparecen.
+- Revisa usuario, contraseña y servicio de Oracle en ConexionBD.java antes de ejecutar.
+- Consulta README.md para los pasos de ejecución.

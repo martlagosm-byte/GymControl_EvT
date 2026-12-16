@@ -1,0 +1,4 @@
+
+CREATE USER gymcontrol IDENTIFIED BY gymcontrol;
+GRANT CONNECT, RESOURCE TO gymcontrol;
+ALTER USER gymcontrol QUOTA UNLIMITED ON USERS;
